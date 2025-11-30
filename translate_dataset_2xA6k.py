@@ -12,7 +12,7 @@ for name in ("semaphore", "Semaphore"):
     if name in rt._CLEANUP_FUNCS:
         del rt._CLEANUP_FUNCS[name]
 
-HF_TOKEN = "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"
+HF_TOKEN = ""
 DATASET_IN = "karpathy/fineweb-edu-100b-shuffle"
 OUT_DIR = "/root/dataset/translated_fw"
 MODEL_NAME = "facebook/nllb-200-distilled-600M"
